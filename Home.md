@@ -4,6 +4,6 @@
 
 This document derives the equations used to implement the back propagation algorithm in these classes.  This is how the network learns.
 
-https://github.com/mbroihier/ml.git/twoLayerXOR.pdf
+https://github.com/mbroihier/ml/blob/master/twoLayerXOR.pdf
 
 
